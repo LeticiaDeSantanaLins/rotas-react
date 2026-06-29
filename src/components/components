@@ -1,0 +1,14 @@
+// src/components/Home.jsx
+  export default function Home() {
+    return <h2>Página Home</h2>;
+  }
+  
+  // src/components/Sobre.jsx
+  export default function Sobre() {
+    return <h2>Página Sobre</h2>;
+  }
+ 
+ // src/components/Contato.jsx
+ export default function Contato() {
+   return <h2>Página Contato</h2>;
+ }
