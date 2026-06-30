@@ -1,0 +1,15 @@
+/* ===== Estrutura ===== */
+
+.cursos {
+  padding: 40px;
+}
+
+/* ===== Lista de cursos ===== */
+
+.cursos ul {
+  margin-top: 20px;
+}
+
+.cursos li {
+  margin-bottom: 10px;
+}

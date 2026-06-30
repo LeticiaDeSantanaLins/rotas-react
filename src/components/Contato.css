@@ -1,0 +1,11 @@
+/* ===== Estrutura ===== */
+
+.contato {
+  padding: 40px;
+}
+
+/* ===== Informações ===== */
+
+.contato p {
+  margin: 10px 0;
+}

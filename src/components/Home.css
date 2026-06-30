@@ -1,0 +1,28 @@
+/* ===== Estrutura da página ===== */
+
+.home {
+  text-align: center;
+  padding: 40px;
+}
+
+/* ===== Título ===== */
+
+.home h1 {
+  color: #2c3e50;
+}
+
+/* ===== Texto ===== */
+
+.home p {
+  color: #666;
+  margin-top: 10px;
+}
+
+/* ===== Botão ===== */
+
+.home button {
+  margin-top: 30px;
+  color: white;
+  background-color: rgba(17, 0, 255, 0.582);
+  
+}
